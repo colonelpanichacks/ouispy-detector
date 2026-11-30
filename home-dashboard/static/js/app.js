@@ -379,7 +379,7 @@ const TILES = {
     "esri-sat":     { name: "Satellite (Esri)", url: ESRI("World_Imagery"), attr: A_ESRI + ", Maxar, Earthstar Geographics", max: 19 },
     "esri-hybrid":  { name: "Satellite + labels (Esri)", url: ESRI("World_Imagery"), attr: A_ESRI + ", Maxar, Earthstar Geographics", max: 19,
                       labels: ESRI("Reference/World_Boundaries_and_Places") },
-    "usgs-sat":     { name: "USGS imagery + topo (US only)", url: "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}",
+    "usgs-sat":     { name: "USGS imagery (US only)", url: "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}",
                       attr: 'Tiles courtesy of the <a href="https://usgs.gov/">U.S. Geological Survey</a>', max: 16 },
     "osm":          { name: "OpenStreetMap", url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png", attr: A_OSM, max: 19 },
     "osm-hot":      { name: "OpenStreetMap Humanitarian", url: "https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png",
